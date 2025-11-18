@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculator.MainPage">
+
+    <Grid ColumnDefinitions="*,*,*,*"
+          RowSpacing="5"
+          ColumnSpacing="5"
+          Margin="5"
+          Padding="5">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="4">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Label x:Name="ExpressionLabel"
+                   Grid.Row="0"
+                   HorizontalTextAlignment="End"
+                   VerticalTextAlignment="Center"
+                   FontSize="16"
+                   TextColor="Gray" />
+
+            <Entry x:Name="Display"
+                   Grid.Row="1"
+                   Grid.Column="0"
+                   Grid.ColumnSpan="4"
+                   Keyboard="Numeric"
+                   HorizontalTextAlignment="End"
+                   FontSize="28" />
+        </Grid>
+
+        <Button x:Name="NumberButton7" Text="7"
+                Grid.Row="1" Grid.Column="0"
+                Clicked="OnNumberPressed" />
+        <Button x:Name="NumberButton8" Text="8"
+                Grid.Row="1" Grid.Column="1"
+                Clicked="OnNumberPressed" />
+        <Button x:Name="NumberButton9" Text="9"
+                Grid.Row="1" Grid.Column="2"
+                Clicked="OnNumberPressed" />
+        <Button x:Name="NumberOperatorButtonDivide" Text="/"
+                Grid.Row="1" Grid.Column="3"
+                Clicked="OnOperatorPressed" />
+
+        <Button x:Name="NumberButton4" Text="4"
+                Grid.Row="2" Grid.Column="0"
+                Clicked="OnNumberPressed" />
+        <Button x:Name="NumberButton5" Text="5"
+                Grid.Row="2" Grid.Column="1"
+                Clicked="OnNumberPressed" />
+        <Button x:Name="NumberButton6" Text="6"
+                Grid.Row="2" Grid.Column="2"
+                Clicked="OnNumberPressed" />
+        <Button x:Name="NumberOperatorButtonMultiply" Text="*"
+                Grid.Row="2" Grid.Column="3"
+                Clicked="OnOperatorPressed" />
+
+        <Button x:Name="NumberButton1" Text="1"
+                Grid.Row="3" Grid.Column="0"
+                Clicked="OnNumberPressed" />
+        <Button x:Name="NumberButton2" Text="2"
+                Grid.Row="3" Grid.Column="1"
+                Clicked="OnNumberPressed" />
+        <Button x:Name="NumberButton3" Text="3"
+                Grid.Row="3" Grid.Column="2"
+                Clicked="OnNumberPressed" />
+        <Button x:Name="NumberOperatorButtonSubtract" Text="-"
+                Grid.Row="3" Grid.Column="3"
+                Clicked="OnOperatorPressed" />
+
+        <Button x:Name="NumberButton0" Text="0"
+                Grid.Row="4" Grid.Column="0"
+                Clicked="OnNumberPressed" />
+        <Button x:Name="DecimalButton" Text="."
+                Grid.Row="4" Grid.Column="1"
+                Clicked="OnDecimalPointPressed" />
+        <Button x:Name="OperatorButtonEqual" Text="="
+                Grid.Row="4" Grid.Column="2"
+                Clicked="OnOperatorPressed" />
+        <Button x:Name="NumberOperatorButtonAdd" Text="+"
+                Grid.Row="4" Grid.Column="3"
+                Clicked="OnOperatorPressed" />
+
+        <Button x:Name="ButtonCE" Text="CE"
+                Grid.Row="5" Grid.Column="0"
+                Clicked="OnClearEntryPressed" />
+        <Button x:Name="ButtonC" Text="C"
+                Grid.Row="5" Grid.Column="1"
+                Clicked="OnClearAllPressed" />
+        <Button x:Name="ButtonSqrt" Text="√"
+                Grid.Row="5" Grid.Column="2"
+                Clicked="OnSqrtPressed" />
+        <Button x:Name="ButtonSquare" Text="x²"
+                Grid.Row="5" Grid.Column="3"
+                Clicked="OnSquarePressed" />
+
+    </Grid>
+
+</ContentPage>
